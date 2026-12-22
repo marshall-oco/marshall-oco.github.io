@@ -318,7 +318,7 @@
 {"bytes":14510,"id":"tools/walleye-enter-qemu/tests/judge.rs","lines":395,"path":"tools/walleye-enter-qemu/tests/judge.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":7664,"id":"tools/walleye-health-roots/src/lib.rs","lines":194,"path":"tools/walleye-health-roots/src/lib.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":5292,"id":"tools/walleye-health-roots/tests/battery_capacity.rs","lines":165,"path":"tools/walleye-health-roots/tests/battery_capacity.rs","project":"linux-phone-oco/google-walleye-lab"}
-{"bytes":3948,"id":"tools/walleye-health-roots/tests/charger_online.rs","lines":116,"path":"tools/walleye-health-roots/tests/charger_online.rs","project":"linux-phone-oco/google-walleye-lab"}
+{"bytes":5184,"id":"tools/walleye-health-roots/tests/charger_online.rs","lines":141,"path":"tools/walleye-health-roots/tests/charger_online.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":3253,"id":"tools/walleye-images-complete/src/cli.rs","lines":75,"path":"tools/walleye-images-complete/src/cli.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":14108,"id":"tools/walleye-images-complete/src/lib.rs","lines":362,"path":"tools/walleye-images-complete/src/lib.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":1037,"id":"tools/walleye-images-complete/src/main.rs","lines":34,"path":"tools/walleye-images-complete/src/main.rs","project":"linux-phone-oco/google-walleye-lab"}
