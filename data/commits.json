@@ -2392,6 +2392,7 @@
 {"at":"2026-11-18T19:24:34Z","by":"grenudi","id":"b6e0ef4","project":"linux-phone-oco/docs","says":"feat(queries): milestones name goal steps - step:daily-usable-phone@DEVICE (#540)"}
 {"at":"2026-11-17T01:38:21Z","by":"grenudi","id":"b6f5db4","project":"linux-phone-oco/docs","says":"feat: Tests: a known gap counted apart from a failure, in every run (#98)"}
 {"at":"2026-12-19T10:00:17Z","by":"feeds","id":"b724b23","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
+{"at":"2026-12-27T11:09:05Z","by":"feeds","id":"b75a53b","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-12-02T10:40:20Z","by":"grenudi","id":"b793676","project":"linux-phone-oco/docs","says":"docs(backlog): the lanes' logic-in-shell scripts refactored whole, after typed relations (#1199)"}
 {"at":"2026-12-12T17:50:13Z","by":"grenudi","id":"b798ec0","project":"linux-phone-oco/docs","says":"docs: the author's resume turn; orchestration-how-it-stands for the renewal (#1326)"}
 {"at":"2026-11-17T16:43:25Z","by":"grenudi","id":"b7c01a1","project":"linux-phone-oco/docs","says":"walleye first boot tries (#247)"}
@@ -7156,6 +7157,7 @@
 {"at":"2026-11-14T21:35:37Z","by":"grenudi","id":"9106643","project":"marshall-oco/marshall-oco.github.io","record":"g-20261114-213521","says":"ci: the observatory observes by holding: what a route reads reaches the page (#10)"}
 {"at":"2026-11-15T10:01:41Z","by":"oco observe","id":"9149196","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T06:18:23Z","by":"oco observe","id":"91d0688","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-27T06:06:44Z","by":"oco observe","id":"91f902f","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-24T00:07:57Z","by":"oco observe","id":"9227b80","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T20:11:44Z","by":"oco observe","id":"928d97b","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-12-24T19:00:29Z","by":"oco observe","id":"941e427","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -9226,6 +9228,7 @@
 {"at":"2026-11-10T20:46:58Z","by":"oco harvest","id":"f698227","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T04:35:28Z","by":"oco harvest","id":"f742768","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T17:05:52Z","by":"oco harvest","id":"f78ac9c","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-27T13:19:46Z","by":"oco harvest","id":"f78d296","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T15:41:18Z","by":"oco harvest","id":"f7a0bd5","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-12T19:40:00Z","by":"grenudi","id":"f7b953e","project":"open-commons-observatory/open-commons-observatory.github.io","record":"g-20261112-193943","says":"feat: the observatory observes: what has run in every place, in the picture (#74)"}
 {"at":"2026-11-17T23:00:08Z","by":"oco harvest","id":"f7cca9b","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
