@@ -168,12 +168,12 @@
 {"bytes":5097,"id":"crates/flow/src/written.rs","lines":133,"path":"crates/flow/src/written.rs","project":"grenudi/ideal-agent"}
 {"bytes":6988,"id":"crates/flow/tests/flow_cli.rs","lines":207,"path":"crates/flow/tests/flow_cli.rs","project":"grenudi/ideal-agent"}
 {"bytes":9547,"id":"crates/flow/tests/ntfy_cli.rs","lines":255,"path":"crates/flow/tests/ntfy_cli.rs","project":"grenudi/ideal-agent"}
-{"bytes":75389,"id":"crates/idea-pins/src/ideas.rs","lines":1301,"path":"crates/idea-pins/src/ideas.rs","project":"grenudi/ideal-agent"}
+{"bytes":75692,"id":"crates/idea-pins/src/ideas.rs","lines":1309,"path":"crates/idea-pins/src/ideas.rs","project":"grenudi/ideal-agent"}
 {"bytes":1774,"id":"crates/idea-pins/src/lib.rs","lines":54,"path":"crates/idea-pins/src/lib.rs","project":"grenudi/ideal-agent"}
 {"bytes":6475,"id":"crates/land/src/builds.rs","lines":172,"path":"crates/land/src/builds.rs","project":"grenudi/ideal-agent"}
-{"bytes":19393,"id":"crates/land/src/cache.rs","lines":537,"path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
+{"bytes":23080,"id":"crates/land/src/cache.rs","lines":615,"path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
 {"bytes":7309,"id":"crates/land/src/cli.rs","lines":134,"path":"crates/land/src/cli.rs","project":"grenudi/ideal-agent"}
-{"bytes":12251,"id":"crates/land/src/contract.rs","lines":235,"path":"crates/land/src/contract.rs","project":"grenudi/ideal-agent"}
+{"bytes":12286,"id":"crates/land/src/contract.rs","lines":235,"path":"crates/land/src/contract.rs","project":"grenudi/ideal-agent"}
 {"bytes":41098,"id":"crates/land/src/github.rs","lines":1057,"path":"crates/land/src/github.rs","project":"grenudi/ideal-agent"}
 {"bytes":22834,"id":"crates/land/src/guards.rs","lines":617,"path":"crates/land/src/guards.rs","project":"grenudi/ideal-agent"}
 {"bytes":14667,"id":"crates/land/src/lib.rs","lines":365,"path":"crates/land/src/lib.rs","project":"grenudi/ideal-agent"}
@@ -1203,7 +1203,7 @@
 {"bytes":7284,"id":"tests/reserved-ranges/tests/surya.rs","lines":212,"path":"tests/reserved-ranges/tests/surya.rs","project":"linux-phone-oco/surya-lab"}
 {"bytes":12049,"id":"tests/write-on-virtual-disks/examples/stand-in-writer.rs","lines":306,"path":"tests/write-on-virtual-disks/examples/stand-in-writer.rs","project":"linux-phone-oco/surya-lab"}
 {"bytes":5336,"id":"tests/write-on-virtual-disks/src/app.rs","lines":130,"path":"tests/write-on-virtual-disks/src/app.rs","project":"linux-phone-oco/surya-lab"}
-{"bytes":51244,"id":"tests/write-on-virtual-disks/src/bin/day-before.rs","lines":1282,"path":"tests/write-on-virtual-disks/src/bin/day-before.rs","project":"linux-phone-oco/surya-lab"}
+{"bytes":50732,"id":"tests/write-on-virtual-disks/src/bin/day-before.rs","lines":1273,"path":"tests/write-on-virtual-disks/src/bin/day-before.rs","project":"linux-phone-oco/surya-lab"}
 {"bytes":21916,"id":"tests/write-on-virtual-disks/src/bin/rehearse-vm.rs","lines":629,"path":"tests/write-on-virtual-disks/src/bin/rehearse-vm.rs","project":"linux-phone-oco/surya-lab"}
 {"bytes":17502,"id":"tests/write-on-virtual-disks/src/cases.rs","lines":494,"path":"tests/write-on-virtual-disks/src/cases.rs","project":"linux-phone-oco/surya-lab"}
 {"bytes":7006,"id":"tests/write-on-virtual-disks/src/cli.rs","lines":211,"path":"tests/write-on-virtual-disks/src/cli.rs","project":"linux-phone-oco/surya-lab"}

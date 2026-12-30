@@ -681,11 +681,12 @@
 {"id":"crates/flow/tests/ntfy_cli.rs:it_goes_on_from_where_it_was_left","line":155,"name":"it_goes_on_from_where_it_was_left","path":"crates/flow/tests/ntfy_cli.rs","project":"grenudi/ideal-agent"}
 {"id":"crates/flow/tests/ntfy_cli.rs:the_phones_words_come_in_once_and_the_flows_go_out","line":113,"name":"the_phones_words_come_in_once_and_the_flows_go_out","path":"crates/flow/tests/ntfy_cli.rs","project":"grenudi/ideal-agent"}
 {"id":"crates/flow/tests/ntfy_cli.rs:what_another_brings_in_the_persons_name_reaches_the_person","line":216,"name":"what_another_brings_in_the_persons_name_reaches_the_person","path":"crates/flow/tests/ntfy_cli.rs","project":"grenudi/ideal-agent"}
-{"id":"crates/land/src/cache.rs:a_left_install_belongs_to_its_pin","line":467,"name":"a_left_install_belongs_to_its_pin","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
-{"id":"crates/land/src/cache.rs:a_size_reads_with_its_unit","line":488,"name":"a_size_reads_with_its_unit","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
-{"id":"crates/land/src/cache.rs:the_limit_is_what_leaves_the_floor_free","line":511,"name":"the_limit_is_what_leaves_the_floor_free","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
-{"id":"crates/land/src/cache.rs:the_lock_is_beside_the_folder","line":480,"name":"the_lock_is_beside_the_folder","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
-{"id":"crates/land/src/cache.rs:the_rules_default_and_refuse_what_does_not_read","line":497,"name":"the_rules_default_and_refuse_what_does_not_read","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
+{"id":"crates/land/src/cache.rs:a_left_install_belongs_to_its_pin","line":499,"name":"a_left_install_belongs_to_its_pin","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
+{"id":"crates/land/src/cache.rs:a_size_reads_with_its_unit","line":520,"name":"a_size_reads_with_its_unit","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
+{"id":"crates/land/src/cache.rs:short_of_the_floor_what_was_used_today_stays","line":572,"name":"short_of_the_floor_what_was_used_today_stays","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
+{"id":"crates/land/src/cache.rs:the_limit_is_what_leaves_the_floor_free","line":543,"name":"the_limit_is_what_leaves_the_floor_free","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
+{"id":"crates/land/src/cache.rs:the_lock_is_beside_the_folder","line":512,"name":"the_lock_is_beside_the_folder","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
+{"id":"crates/land/src/cache.rs:the_rules_default_and_refuse_what_does_not_read","line":529,"name":"the_rules_default_and_refuse_what_does_not_read","path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}
 {"id":"crates/land/src/contract.rs:the_declaration_holds","line":230,"name":"the_declaration_holds","path":"crates/land/src/contract.rs","project":"grenudi/ideal-agent"}
 {"id":"crates/land/src/github.rs:only_success_skipped_or_neutral_pass","line":974,"name":"only_success_skipped_or_neutral_pass","path":"crates/land/src/github.rs","project":"grenudi/ideal-agent"}
 {"id":"crates/land/src/github.rs:statuses_missing_checks_and_unread_rollups","line":1033,"name":"statuses_missing_checks_and_unread_rollups","path":"crates/land/src/github.rs","project":"grenudi/ideal-agent"}
